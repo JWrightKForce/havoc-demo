@@ -1,0 +1,22 @@
+# Havoc Demo - Agents Requirements
+# ==================================
+
+# LLM Providers
+openai>=1.0.0
+anthropic>=0.3.0
+
+# Core dependencies
+sqlite3  # Built into Python
+dataclasses  # Built into Python 3.7+
+typing  # Built into Python
+
+# Optional: For enhanced LLM features
+tiktoken  # For token counting
+requests  # For HTTP requests to LLM APIs
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Environment management
+python-dotenv>=1.0.0  # For .env file support

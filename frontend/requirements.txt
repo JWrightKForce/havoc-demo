@@ -1,0 +1,16 @@
+# Havoc Demo - Frontend Requirements
+# ==================================
+
+# Web Framework
+Flask>=2.3.0
+
+# Database
+sqlite3  # Built into Python
+
+# System dependencies
+pathlib  # Built into Python 3.4+
+datetime  # Built into Python
+json  # Built into Python
+
+# Development
+python-dotenv>=1.0.0  # For environment variables
